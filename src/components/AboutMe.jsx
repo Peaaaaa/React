@@ -11,7 +11,7 @@ function AboutMe() {
       <p>
         I live in Pilipog, Cordova, Cebu.
     </p>
-    <p>I love playing online games, watching anime, and reading manga.</p>
+    <p>I love playing online games, watching animes, and reading mangas.</p>
         </div>
   );
 }
